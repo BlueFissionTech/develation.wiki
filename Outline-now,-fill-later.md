@@ -1,7 +1,7 @@
-o	Data types
+## 	Data types
 
-o	Events
+## 	Events
 
-o	Collections
+## 	Collections
 
-o	Behavioral components
+## 	Behavioral components
