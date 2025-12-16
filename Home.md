@@ -1,7 +1,7 @@
-# What is DevElation?-
+##  What is DevElation?-
 
-# Core principles (minimalism, modularity, GOFAI influences)-
+## Core principles (minimalism, modularity, GOFAI influences)-
 
-# Installation-
+## Installation-
 
 
