@@ -1,4 +1,4 @@
-##  What is DevElation?-
+## What is DevElation?-
 
 ## Core principles (minimalism, modularity, GOFAI influences)-
 
