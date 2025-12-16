@@ -1,5 +1,5 @@
-o	How to submit PRs
+## 	How to submit PRs
 
-o	Coding standards
+## 	Coding standards
 
-o	How to add docs/examples
+## 	How to add docs/examples
