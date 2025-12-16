@@ -1,5 +1,5 @@
-Basic example-
+## Basic example-
 
-Event/Behavior example-
+## Event/Behavior example-
 
-Recommended project structure-
+## Recommended project structure-
