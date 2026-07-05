@@ -1,1 +1,19 @@
-# Behaviors Hooks And Events\n\nDevElation's behavior system provides Event, State, Action, Meta, dispatching, hooks, filters, and lifecycle-aware objects. The goal is reusable coordination, not application-specific event taxonomies.\n\n## Concepts\n\n- Event marks that something happened.\n- State describes a durable condition.\n- Action describes work being performed.\n- Meta carries structured context such as data, info, and when.\n- Hooks and filters allow extension without changing package code.\n\n## Guidance\n\nUse behavior events for meaningful lifecycle changes, not routine control flow. Keep hooks inactive unless registered. Keep callback inputs and outputs documented enough that downstream packages can extend safely.\n\n## Adjacent Packages\n\nAutomata, Annex, JenSS, Opus, Reactor, and microservices can compose these behaviors, but domain-specific automation or app orchestration should live in those packages.
+# Behaviors Hooks And Events
+
+DevElation's behavior system provides `Event`, `State`, `Action`, `Meta`, dispatching, hooks, filters, and lifecycle-aware objects. The goal is reusable coordination, not application-specific event taxonomies.
+
+## Concepts
+
+- `Event` marks that something happened.
+- `State` describes a durable condition.
+- `Action` describes work being performed.
+- `Meta` carries structured context such as data, info, and when.
+- Hooks and filters allow extension without changing package code.
+
+## Guidance
+
+Use behavior events for meaningful lifecycle changes, not routine control flow. Keep hooks inactive unless registered. Keep callback inputs and outputs documented enough that downstream packages can extend safely.
+
+## Adjacent Packages
+
+Automata, Annex, JenSS, Opus, Reactor, and microservices can compose these behaviors, but domain-specific automation or app orchestration should live in those packages.
