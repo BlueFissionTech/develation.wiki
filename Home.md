@@ -1,7 +1,1 @@
-## What is DevElation?-
-
-## Core principles (minimalism, modularity, GOFAI influences)-
-
-## Installation-
-
-
+# DevElation\n\nDevElation is the Blue Fission PHP foundation library for primitive value objects, resources, behaviors, storage, services, connections, parsing, CLI, HTML, and system utilities. It is intentionally lower-level than Opus, BlueCore, Reactor, Automata, Annex, JenSS, Materia, and Kyber; those packages and applications should compose DevElation rather than push product-specific policy into it.\n\n## Current Release\n\n- Stable: v1.3.39\n- Ref alpha baseline: v1.3.38-alpha\n- PHP support: 8.2+\n- Package: bluefission/develation\n\n## Documentation Map\n\n- Philosophy And Roadmap\n- Primitive Family\n- Ref Primitive\n- Data And Storage\n- Services And Connections\n- Behaviors Hooks And Events\n- Testing And Release Policy\n\n## Direction\n\nDevElation should provide reusable primitives, lifecycle contracts, data abstractions, hooks, and helper conventions. It should preserve raw PHP interop where native resources, arrays, strings, or framework integrations require it.
