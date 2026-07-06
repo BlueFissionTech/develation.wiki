@@ -1,24 +1,28 @@
-# DevElation
+# DevElation Tutorial
 
-DevElation is the Blue Fission PHP foundation library for primitive value objects, resources, behaviors, storage, services, connections, parsing, CLI, HTML, and system utilities. It is intentionally lower-level than Opus, BlueCore, Reactor, Automata, Annex, JenSS, Materia, and Kyber; those packages and applications should compose DevElation rather than push product-specific policy into it.
+DevElation is the Blue Fission base library for graceful PHP development. It wraps common PHP work, such as values, references, storage, behavior, parsing, services, network helpers, HTML, CLI tooling, and tests, behind small composable primitives.
 
-## Current Release
+The README is the full reference. This wiki is the tutorial path: start at lesson 1, then branch into the area you are actively using.
 
-- Stable: v1.3.39
-- Ref alpha baseline: v1.3.38-alpha
-- PHP support: 8.2+
-- Package: bluefission/develation
+## Learning Path
 
-## Documentation Map
+1. [[Getting Started|01 Getting Started]] - install the package, understand the design, and write the first script.
+2. [[Primitives And Helpers|02 Primitives And Helpers]] - use `Val`, `Str`, `Arr`, `Num`, `Flag`, `Obj`, `Date`, `Func`, and helper entrypoints.
+3. [[Ref And Resources|03 Ref And Resources]] - wrap references, streams, resources, ownership, cursor movement, and chunks.
+4. [[Behaviors Hooks And Events|04 Behaviors Hooks And Events]] - compose event-driven objects with states, actions, and hooks.
+5. [[Data Storage And Queues|05 Data Storage And Queues]] - read, write, validate, queue, log, and model lightweight graph data.
+6. [[Connections And Networking|06 Connections And Networking]] - use connection lifecycles, HTTP helpers, PSR-style requests, email, and IP utilities.
+7. [[Services And Application Flows|07 Services And Application Flows]] - map routes, delegate services, and build small behavior-aware flows.
+8. [[Parsing HTML And Templates|08 Parsing HTML And Templates]] - render Vibe templates, includes, loops, scoped data, forms, tables, and XML helpers.
+9. [[CLI System And Utilities|09 CLI System And Utilities]] - use terminal output, argument parsing, process helpers, command lookup, async, IPC, and utility guards.
+10. [[Security Testing And Releases|10 Security Testing And Releases]] - hash safely, run the test matrix, keep integrations opt-in, and prepare releases.
 
-- Philosophy And Roadmap
-- Primitive Family
-- Ref Primitive
-- Data And Storage
-- Services And Connections
-- Behaviors Hooks And Events
-- Testing And Release Policy
+## When To Use DevElation
 
-## Direction
+Use DevElation when you want expressive PHP primitives with hooks and behavior-aware lifecycles. It is especially useful when a project benefits from consistent value handling, fluent transformations, event hooks, or small framework pieces without adopting a heavy application framework.
 
-DevElation should provide reusable primitives, lifecycle contracts, data abstractions, hooks, and helper conventions. It should preserve raw PHP interop where native resources, arrays, strings, or framework integrations require it.
+Keep native PHP calls when they are clearer, when a one-line native call is already obvious, or when wrapping would hide a low-level contract. DevElation should make intent more legible, not less.
+
+## Source Material
+
+This tutorial is sourced from the repository documentation: `README.md`, `datatypes.md`, `ref.md`, `behavior.md`, `data_management.md`, `connections.md`, `network_services.md`, `app_framework.md`, `parsing.md`, `html_tools.md`, `system_tools.md`, `utilities.md`, `security.md`, and `tests.md`.

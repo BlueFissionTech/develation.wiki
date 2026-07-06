@@ -1,24 +1,13 @@
 # Philosophy And Roadmap
 
-DevElation is the low-level PHP substrate for Blue Fission projects. It owns primitive wrappers, resources, storage abstractions, behaviors, services, connections, parsing, CLI, and helper conventions.
+DevElation should make PHP code more graceful, explicit, and composable without hiding native behavior when native behavior is the clearest contract.
 
-## Stable Baseline
+For the guided path through the current stable library surface, start at [[Home]]. For release-oriented cleanup, use [[10 Security Testing And Releases|10 Security Testing And Releases]].
 
-- v1.3.37-alpha captured the pre-Ref master state.
-- v1.3.38-alpha introduced Ref, resource lifecycle helpers, Val conditional chain behavior, and scalar predicate cleanup.
-- v1.3.39 is the first stable release after production-readiness cleanup.
+Future roadmap items should continue the current direction:
 
-## Adjacent Suite Alignment
-
-- Materia and Kyber should consume documented helper surfaces rather than duplicate primitives.
-- Opus, BlueCore, and add-ons should own application assembly while using DevElation for reusable values, services, data, dispatch, and resource contracts.
-- Automata, JenSS, and Annex should compose DevElation for values, hooks, storage, parsing, and lifecycle boundaries without moving automation policy into this package.
-- Reactor integration should focus on predictable values, forms, templates, request/response contracts, and bindings.
-
-## Near Term
-
-1. Keep stable CI green across supported PHP versions.
-2. Expand examples around Ref, storage substitution, service mapping, and primitive idioms.
-3. Add a concise GitHub Pages site using the DevElation circle logo and Blue Fission branding.
-4. Audit downstream suites for helper duplication that belongs in DevElation.
-5. Open package-specific issues for breaking migrations instead of forcing them into DevElation.
+- keep primitive APIs compact and consistent;
+- use wrappers only where ownership, behavior, or readability improves;
+- keep optional integrations opt-in;
+- preserve clean interop with native PHP;
+- document every production-facing surface with an example and a test path.
