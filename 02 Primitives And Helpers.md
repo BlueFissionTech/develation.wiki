@@ -74,19 +74,55 @@ $value = num(10)
 
 Use `endif()` when you need to abandon or close the temporary context and return to the true value without committing a branch.
 
-## Dynamic Slots And Constraints
+## Dynamic Fields, Slots, And Constraints
 
-The value family can be extended with dynamic methods and constraints. This is useful for project-local vocabulary:
+Configurable objects separate dynamic data members from dynamic behavior:
+
+- `field()` registers or reads dynamic members.
+- `slot()` registers dynamic methods.
+- `constraint()` attaches validation rules to fields.
+
+Fields are the data shape of an object. Once a field is registered, it can be accessed through the field API or directly as a property:
 
 ```php
 $product = obj()
     ->field('name', 'Notebook')
     ->field('price', 12.99);
 
+$product->field('sku', 'NB-001');
+
+echo $product->name; // Notebook
+echo $product->sku;  // NB-001
+```
+
+For example, this prints `foobar`:
+
+```php
+$obj = obj();
+$obj->field('test', 'foobar');
+
+echo $obj->test;
+```
+
+Slots are different: use them for callable behavior that should feel like a method on that value family class.
+
+```php
+use BlueFission\Obj;
+
+Obj::slot('label', function () {
+    return $this->name . ' (' . $this->sku . ')';
+});
+
+echo $product->label();
+```
+
+Constraints validate dynamic fields:
+
+```php
 $product->constraint('price', fn ($value) => $value >= 0);
 ```
 
-Slots are good for small, local behavior. Prefer explicit classes when behavior becomes shared domain logic.
+Fields are good for configurable object data. Slots are good for small, local behavior. Prefer explicit classes when behavior becomes shared domain logic.
 
 ## Object Values
 
