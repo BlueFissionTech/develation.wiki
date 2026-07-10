@@ -119,3 +119,9 @@ Use `Collection` for ordered sets, `Group` for grouped values, and `Hierarchical
 ## Design Rule
 
 Use primitives where they clarify intent or compose better than a native call. Do not wrap every PHP operation automatically. The cleanest DevElation code still knows when plain PHP is the right shape.
+
+## Example Models
+
+Use [examples/helpers/workflow.php](https://github.com/BlueFissionTech/develation/blob/master/examples/helpers/workflow.php) as the primitive-family model. It demonstrates helper entrypoints and fluent value work in a single non-interactive script.
+
+Use [examples/todo](https://github.com/BlueFissionTech/develation/tree/master/examples/todo) as the model for primitives inside a small web flow: todos are shaped with `Arr`, due dates use `Date`, and template data is prepared before rendering.

@@ -112,3 +112,9 @@ $path = $graph->shortestPath('a', 'c', function (array $edge): int {
 ```
 
 Use graph utilities when a simple in-memory relationship model is enough and a full graph database would be excessive.
+
+## Example Models
+
+Use [examples/todo](https://github.com/BlueFissionTech/develation/tree/master/examples/todo) as the storage model. It shows the session storage pipeline: `activate()`, `read()`, mutate through `Arr`, `assign()`, and `write()`.
+
+Use [examples/comments](https://github.com/BlueFissionTech/develation/tree/master/examples/comments) as a second model for session-backed structured data, voting, and re-rendering through Vibe templates.

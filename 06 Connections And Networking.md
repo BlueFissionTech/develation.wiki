@@ -101,3 +101,7 @@ Email::sendMail(
 ## Request And Response Objects
 
 Use `Net\Request`, `Net\Response`, `HTTPClient`, and `HTTPClientFactory` when you need PSR-style request/response composition. Use `Connections` when open/query/close lifecycle and behavior hooks matter more.
+
+## Example Model
+
+Use [examples/http/api_packet.php](https://github.com/BlueFissionTech/develation/blob/master/examples/http/api_packet.php) as the HTTP model. It builds a deterministic request/response packet without calling an external service, so it is safe for clean package checkouts while still showing URL, header, JSON, status, trace, and hash helpers.

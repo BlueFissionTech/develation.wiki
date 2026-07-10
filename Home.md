@@ -1,8 +1,12 @@
+<p align="center"><img src="https://raw.githubusercontent.com/BlueFissionTech/develation/master/docs/assets/develation-circle-logo.png" alt="DevElation logo" width="144"></p>
+
 # DevElation Tutorial
 
 DevElation is the Blue Fission base library for graceful PHP development. It wraps common PHP work, such as values, references, storage, behavior, parsing, services, network helpers, HTML, CLI tooling, and tests, behind small composable primitives.
 
 The README is the full reference. This wiki is the tutorial path: start at lesson 1, then branch into the area you are actively using.
+
+Install from [Packagist](https://packagist.org/packages/bluefission/develation) with `composer require bluefission/develation`. The canonical source repository is [BlueFissionTech/develation](https://github.com/BlueFissionTech/develation).
 
 ## Learning Path
 
@@ -16,6 +20,19 @@ The README is the full reference. This wiki is the tutorial path: start at lesso
 8. [[Parsing HTML And Templates|08 Parsing HTML And Templates]] - render Vibe templates, includes, loops, scoped data, forms, tables, and XML helpers.
 9. [[CLI System And Utilities|09 CLI System And Utilities]] - use terminal output, argument parsing, process helpers, command lookup, async, IPC, and utility guards.
 10. [[Security Testing And Releases|10 Security Testing And Releases]] - hash safely, run the test matrix, keep integrations opt-in, and prepare releases.
+
+## Example Models
+
+The repository examples are intentionally small and should be read as tutorial models:
+
+- [Todo List](https://github.com/BlueFissionTech/develation/tree/master/examples/todo) - use this when learning session-backed storage, `Arr`, `Date`, Vibe templates, and controller-style form handling.
+- [Comment Thread](https://github.com/BlueFissionTech/develation/tree/master/examples/comments) - use this when learning session storage, voting, `Str::pluralize()`, and template composition.
+- [Helper Workflow](https://github.com/BlueFissionTech/develation/blob/master/examples/helpers/workflow.php) - use this when learning global helper entrypoints and primitive chaining.
+- [CLI Status Report](https://github.com/BlueFissionTech/develation/blob/master/examples/cli/report.php) - use this when learning args, console tables, progress, and prompts.
+- [CLI Territory Game](https://github.com/BlueFissionTech/develation/blob/master/examples/game/gangs.php) - use this when learning `Behaves`, behavioral state transitions, and CLI narration.
+- [HTTP/API Packet](https://github.com/BlueFissionTech/develation/blob/master/examples/http/api_packet.php) - use this when learning request-shaped `Obj` data, HTTP helpers, headers, JSON, trace values, and hashes.
+
+Read [examples/README.md](https://github.com/BlueFissionTech/develation/blob/master/examples/README.md) as the companion catalog for the lessons below.
 
 ## When To Use DevElation
 

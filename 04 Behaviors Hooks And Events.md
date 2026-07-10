@@ -66,3 +66,7 @@ Avoid hooks for business logic that should be explicit in the service or domain 
 ## Practical Rule
 
 Prefer direct method calls for local logic. Reach for behaviors and hooks when multiple parts of a system need to observe, extend, or coordinate around the same lifecycle.
+
+## Example Model
+
+Use [examples/game/gangs.php](https://github.com/BlueFissionTech/develation/blob/master/examples/game/gangs.php) as the behavior model. The NPC uses `Behaves` and state transitions so decision logic is organized around behaviors rather than loose procedural branches.

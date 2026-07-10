@@ -61,6 +61,10 @@ The important part is the boundary: use DevElation while transforming data, then
 
 Use the README when you need the full feature list. Use this wiki when you are learning the library or deciding which area fits a task.
 
+## Example Model
+
+After this lesson, run or read [examples/helpers/workflow.php](https://github.com/BlueFissionTech/develation/blob/master/examples/helpers/workflow.php). It is the broadest model for the helper surface because it touches `arr()`, `collect()`, `str()`, `num()`, `flag()`, `datetime()`, `filesystem()`, `doc()`, HTTP helpers, and hashing without needing a web server.
+
 ## Next Step
 
 Continue with [[Primitives And Helpers|02 Primitives And Helpers]]. Most of the rest of the library becomes easier once the value family feels natural.

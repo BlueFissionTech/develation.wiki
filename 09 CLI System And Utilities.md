@@ -91,3 +91,9 @@ Use `Mem` when you need a lightweight object memory pool with optional cleanup b
 ## Async And IPC
 
 Async helpers cover promises, forks, sockets, and basic asynchronous helpers. IPC provides lightweight inter-process communication. Use them for small orchestration patterns and keep heavier distributed workflows in a dedicated queue or service layer.
+
+## Example Models
+
+Use [examples/cli/report.php](https://github.com/BlueFissionTech/develation/blob/master/examples/cli/report.php) for CLI args, console tables, progress, status output, and prompts.
+
+Use [examples/game/gangs.php](https://github.com/BlueFissionTech/develation/blob/master/examples/game/gangs.php) for a more narrative CLI flow that combines terminal interaction with behavioral state changes.

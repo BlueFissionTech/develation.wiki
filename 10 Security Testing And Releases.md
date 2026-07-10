@@ -77,3 +77,9 @@ Before a stable release:
 ## Refactor Rule
 
 Do not add library surface simply because it might be useful. Add it when the library uses it, tests cover it, and the method makes the primitive family more coherent.
+
+## Example Models
+
+Use [examples/http/api_packet.php](https://github.com/BlueFissionTech/develation/blob/master/examples/http/api_packet.php) for deterministic content IDs, request traces, and JSON packet output.
+
+Use [tests/Examples/ExamplesSmokeTest.php](https://github.com/BlueFissionTech/develation/blob/master/tests/Examples/ExamplesSmokeTest.php) as the model for keeping non-interactive examples executable as the helper surface evolves.

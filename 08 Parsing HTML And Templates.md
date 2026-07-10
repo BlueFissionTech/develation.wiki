@@ -137,3 +137,9 @@ echo $table->render();
 ## Extending The Parser
 
 To add a tag, define it in `TagRegistry`, implement an element class, register a renderer, and optionally add executor or preparer behavior. Use hooks when you need instrumentation or controlled extension without patching core parser classes.
+
+## Example Models
+
+Use [examples/todo/templates](https://github.com/BlueFissionTech/develation/tree/master/examples/todo/templates) to study a small form-oriented Vibe layout.
+
+Use [examples/comments/templates](https://github.com/BlueFissionTech/develation/tree/master/examples/comments/templates) to study a repeatable threaded view with counts, votes, and composed template data.
